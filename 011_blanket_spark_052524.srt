@@ -1,0 +1,40 @@
+1
+00:00:00,030 --> 00:00:01,682
+Why does my blanket spark at night?
+
+2
+00:00:01,862 --> 00:00:03,396
+Those zaps are real, and
+
+3
+00:00:03,396 --> 00:00:05,248
+they take thousands of volts.
+
+4
+00:00:05,528 --> 00:00:07,677
+Rubbing fabrics together, then pulling
+
+5
+00:00:07,677 --> 00:00:09,599
+them apart, swaps electric charge.
+
+6
+00:00:09,929 --> 00:00:12,354
+Walking on carpet in dry
+
+7
+00:00:12,354 --> 00:00:14,980
+air measured 35,000 volts.
+
+8
+00:00:15,160 --> 00:00:17,170
+In humid air? Just 1,500.
+
+9
+00:00:17,500 --> 00:00:19,288
+So dry winter air lets the charge
+
+10
+00:00:19,288 --> 00:00:21,509
+build up. That's why your blanket sparks!
+
