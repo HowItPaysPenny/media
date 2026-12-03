@@ -1,0 +1,644 @@
+1
+00:00:00,050 --> 00:00:02,523
+A hotel room for $199 a night.
+
+2
+00:00:02,523 --> 00:00:03,760
+You click book.
+
+3
+00:00:04,390 --> 00:00:07,587
+And the bill says $238. Surprise!
+
+4
+00:00:07,587 --> 00:00:09,234
+A $39 resort fee.
+
+5
+00:00:09,234 --> 00:00:12,044
+And since May 2025, a US rule
+
+6
+00:00:12,044 --> 00:00:15,047
+says the total must show first.
+
+7
+00:00:15,227 --> 00:00:16,692
+So why do hotels charge
+
+8
+00:00:16,692 --> 00:00:17,901
+resort fees at all?
+
+9
+00:00:18,481 --> 00:00:18,661
+Hi!
+
+10
+00:00:18,661 --> 00:00:20,700
+I'm Penny, and I follow the money!
+
+11
+00:00:20,880 --> 00:00:22,606
+Today we're cracking the case
+
+12
+00:00:22,606 --> 00:00:24,035
+of the hotel resort fee.
+
+13
+00:00:24,035 --> 00:00:25,702
+The split price, the hotels'
+
+14
+00:00:25,702 --> 00:00:26,833
+side, and the rule.
+
+15
+00:00:27,513 --> 00:00:28,744
+Quick, before we start.
+
+16
+00:00:28,744 --> 00:00:29,440
+Make a guess.
+
+17
+00:00:29,620 --> 00:00:32,065
+In 2015, how much did travelers
+
+18
+00:00:32,065 --> 00:00:34,353
+in the US pay in resort fees?
+
+19
+00:00:34,353 --> 00:00:36,088
+About $200 million, $2
+
+20
+00:00:36,088 --> 00:00:37,982
+billion, or $20 billion?
+
+21
+00:00:40,782 --> 00:00:41,790
+Lock in your answer.
+
+22
+00:00:41,790 --> 00:00:43,302
+We'll crack it before the end.
+
+23
+00:00:43,982 --> 00:00:45,450
+Clue one. The split price.
+
+24
+00:00:46,130 --> 00:00:47,065
+First, the trick.
+
+25
+00:00:47,065 --> 00:00:48,714
+The hotel shows you one price,
+
+26
+00:00:48,714 --> 00:00:49,979
+then adds a second one.
+
+27
+00:00:50,159 --> 00:00:51,232
+That second price,
+
+28
+00:00:51,232 --> 00:00:52,960
+the resort fee, is mandatory.
+
+29
+00:00:52,960 --> 00:00:54,331
+You can't say no to it.
+
+30
+00:00:54,511 --> 00:00:57,551
+The FTC even uses this example.
+
+31
+00:00:57,551 --> 00:01:00,297
+A room at $199 a night, plus
+
+32
+00:01:00,297 --> 00:01:02,945
+a $39 resort fee every day.
+
+33
+00:01:03,575 --> 00:01:06,043
+And FTC economists wrote it plainly.
+
+34
+00:01:06,043 --> 00:01:08,237
+Hotels with separate resort fees
+
+35
+00:01:08,237 --> 00:01:09,951
+appear cheaper, even when
+
+36
+00:01:09,951 --> 00:01:11,871
+the total price is the same.
+
+37
+00:01:12,051 --> 00:01:13,264
+A $39 surprise?
+
+38
+00:01:13,264 --> 00:01:15,042
+My copper is blushing!
+
+39
+00:01:15,822 --> 00:01:17,791
+So picture two hotels with
+
+40
+00:01:17,791 --> 00:01:19,380
+the same total price.
+
+41
+00:01:19,380 --> 00:01:20,516
+One shows $238.
+
+42
+00:01:20,516 --> 00:01:23,014
+The other shows $199, plus a fee.
+
+43
+00:01:23,194 --> 00:01:24,599
+Which one looks cheaper?
+
+44
+00:01:24,599 --> 00:01:25,419
+The split one.
+
+45
+00:01:25,419 --> 00:01:27,411
+So the honest hotel looks pricier.
+
+46
+00:01:27,591 --> 00:01:29,520
+And the FTC paper says separate
+
+47
+00:01:29,520 --> 00:01:31,512
+fees make it harder, and slower,
+
+48
+00:01:31,512 --> 00:01:32,943
+to find the real price.
+
+49
+00:01:33,723 --> 00:01:34,910
+But if the total price
+
+50
+00:01:34,910 --> 00:01:36,368
+is the same in the end, why
+
+51
+00:01:36,368 --> 00:01:37,501
+would a hotel bother?
+
+52
+00:01:37,681 --> 00:01:39,564
+Therefore, let's hear the hotels' side.
+
+53
+00:01:40,244 --> 00:01:41,886
+Clue two. The hotels' side.
+
+54
+00:01:42,566 --> 00:01:44,790
+Hotels have a reason of their own.
+
+55
+00:01:44,790 --> 00:01:46,752
+In the FTC paper, hotels claim
+
+56
+00:01:46,752 --> 00:01:49,107
+resort fees cut the commissions they
+
+57
+00:01:49,107 --> 00:01:50,676
+pay to booking websites.
+
+58
+00:01:50,856 --> 00:01:52,514
+Remember, that's the hotels'
+
+59
+00:01:52,514 --> 00:01:53,757
+claim, not a finding.
+
+60
+00:01:53,757 --> 00:01:55,355
+Noted, says this detective.
+
+61
+00:01:55,985 --> 00:01:57,437
+So the FTC's economists
+
+62
+00:01:57,437 --> 00:01:58,637
+took a closer look.
+
+63
+00:01:58,817 --> 00:01:59,756
+Their conclusion?
+
+64
+00:01:59,756 --> 00:02:02,184
+Separate fees are unlikely to bring benefits
+
+65
+00:02:02,184 --> 00:02:03,619
+that make up for the harm.
+
+66
+00:02:04,599 --> 00:02:05,594
+So where do you
+
+67
+00:02:05,594 --> 00:02:06,787
+meet a resort fee?
+
+68
+00:02:06,787 --> 00:02:07,848
+In the FTC's own
+
+69
+00:02:07,848 --> 00:02:09,240
+example, at a resort.
+
+70
+00:02:09,420 --> 00:02:10,624
+The room key comes with
+
+71
+00:02:10,624 --> 00:02:11,619
+a second price tag.
+
+72
+00:02:11,799 --> 00:02:13,203
+Use the extras or not,
+
+73
+00:02:13,203 --> 00:02:15,628
+a mandatory fee is charged either way.
+
+74
+00:02:15,808 --> 00:02:17,887
+Mandatory means every guest pays it.
+
+75
+00:02:17,887 --> 00:02:19,330
+That's what makes it part
+
+76
+00:02:19,330 --> 00:02:20,369
+of the real price.
+
+77
+00:02:21,149 --> 00:02:21,928
+Pop quiz!
+
+78
+00:02:22,108 --> 00:02:24,611
+In the FTC paper, what share
+
+79
+00:02:24,611 --> 00:02:27,562
+of US hotels charged resort fees?
+
+80
+00:02:27,562 --> 00:02:29,529
+About 7%, 27%, or 70%?
+
+81
+00:02:32,979 --> 00:02:34,269
+About 7%!
+
+82
+00:02:34,449 --> 00:02:35,467
+Rare, but where you
+
+83
+00:02:35,467 --> 00:02:36,806
+meet one, it's mandatory.
+
+84
+00:02:37,386 --> 00:02:38,122
+Clue cracked.
+
+85
+00:02:38,122 --> 00:02:39,934
+A split price looks cheaper than
+
+86
+00:02:39,934 --> 00:02:41,520
+the same total in one piece.
+
+87
+00:02:41,700 --> 00:02:42,469
+I crack a new
+
+88
+00:02:42,469 --> 00:02:43,948
+money mystery every week.
+
+89
+00:02:43,948 --> 00:02:45,250
+Subscribe so you don't
+
+90
+00:02:45,250 --> 00:02:46,374
+miss the next case.
+
+91
+00:02:47,054 --> 00:02:48,713
+Remember your guess from the start?
+
+92
+00:02:48,713 --> 00:02:49,567
+Here's the answer.
+
+93
+00:02:50,197 --> 00:02:53,620
+About $2 billion, reportedly, in 2015!
+
+94
+00:02:54,020 --> 00:02:56,296
+It adds up fee by fee, like
+
+95
+00:02:56,296 --> 00:02:58,825
+the FTC's $39 on a $238 night.
+
+96
+00:02:59,005 --> 00:03:00,201
+About $2 billion?
+
+97
+00:03:00,201 --> 00:03:02,382
+That's about 200 billion of me!
+
+98
+00:03:03,362 --> 00:03:04,490
+And that's why the fee
+
+99
+00:03:04,490 --> 00:03:05,669
+is worth fighting over.
+
+100
+00:03:05,669 --> 00:03:07,515
+Let's zoom out to the whole country.
+
+101
+00:03:08,145 --> 00:03:11,401
+In 2015, travelers in the US reportedly
+
+102
+00:03:11,401 --> 00:03:14,490
+paid about $2 billion in resort fees.
+
+103
+00:03:14,670 --> 00:03:17,087
+That's 35% more than the year before.
+
+104
+00:03:17,267 --> 00:03:18,136
+Money that wasn't
+
+105
+00:03:18,136 --> 00:03:19,618
+in the room rate shown first.
+
+106
+00:03:20,598 --> 00:03:21,867
+Clue three. The rule.
+
+107
+00:03:22,547 --> 00:03:24,852
+But in 2025, the rules changed.
+
+108
+00:03:24,852 --> 00:03:26,191
+The FTC's fee rule
+
+109
+00:03:26,191 --> 00:03:27,604
+took effect in May.
+
+110
+00:03:27,784 --> 00:03:29,750
+Hotels must show the total price,
+
+111
+00:03:29,750 --> 00:03:31,775
+with every mandatory fee included.
+
+112
+00:03:31,955 --> 00:03:33,505
+And that total must be shown
+
+113
+00:03:33,505 --> 00:03:35,720
+more prominently than most other prices.
+
+114
+00:03:36,350 --> 00:03:38,773
+But the rule doesn't ban resort fees.
+
+115
+00:03:38,773 --> 00:03:39,887
+The fee can stay.
+
+116
+00:03:39,887 --> 00:03:41,131
+It just can't hide.
+
+117
+00:03:41,131 --> 00:03:42,114
+Unlike me, down
+
+118
+00:03:42,114 --> 00:03:43,424
+the back of a couch.
+
+119
+00:03:43,604 --> 00:03:45,843
+The FTC says shoppers save up to
+
+120
+00:03:45,843 --> 00:03:48,293
+53 million hours a year hunting for
+
+121
+00:03:48,293 --> 00:03:51,442
+real prices, for hotels and tickets together.
+
+122
+00:03:52,422 --> 00:03:54,099
+And states chase hidden fees too.
+
+123
+00:03:54,729 --> 00:03:57,421
+Hyatt agreed to pay $1.25 million
+
+124
+00:03:57,421 --> 00:04:01,174
+in a settlement with Texas's attorney general.
+
+125
+00:04:01,354 --> 00:04:03,555
+And in 2024, a Colorado settlement
+
+126
+00:04:03,555 --> 00:04:05,562
+made Marriott show the total as
+
+127
+00:04:05,562 --> 00:04:07,180
+the most prominent price.
+
+128
+00:04:07,960 --> 00:04:08,966
+Quick maths break!
+
+129
+00:04:08,966 --> 00:04:10,475
+Let's price a long weekend.
+
+130
+00:04:10,655 --> 00:04:11,932
+3 nights.
+
+131
+00:04:11,932 --> 00:04:15,762
+Room: 3 times $199 is $597.
+
+132
+00:04:15,942 --> 00:04:19,016
+Fee: 3 times $39 is $117.
+
+133
+00:04:19,646 --> 00:04:21,913
+Total: $714!
+
+134
+00:04:22,093 --> 00:04:24,086
+The headline said $199.
+
+135
+00:04:24,086 --> 00:04:25,818
+The total says $714.
+
+136
+00:04:26,598 --> 00:04:28,488
+So here's how the money machine works.
+
+137
+00:04:28,668 --> 00:04:30,075
+Show a lower price first.
+
+138
+00:04:30,255 --> 00:04:31,927
+It looks cheaper next to the others...
+
+139
+00:04:32,107 --> 00:04:33,093
+...so guests book.
+
+140
+00:04:33,273 --> 00:04:34,808
+Then the fee adds the rest.
+
+141
+00:04:34,808 --> 00:04:35,603
+Round it goes.
+
+142
+00:04:35,603 --> 00:04:37,536
+Until the total had to show first.
+
+143
+00:04:38,716 --> 00:04:39,704
+Penny's verdict!
+
+144
+00:04:39,884 --> 00:04:42,381
+Hotels charge resort fees because a split
+
+145
+00:04:42,381 --> 00:04:44,697
+price looks lower than the same total.
+
+146
+00:04:44,877 --> 00:04:46,000
+The fee isn't banned.
+
+147
+00:04:46,000 --> 00:04:47,444
+It just can't hide anymore.
+
+148
+00:04:47,624 --> 00:04:49,411
+Since May 2025, the total
+
+149
+00:04:49,411 --> 00:04:51,127
+price has to show first.
+
+150
+00:04:51,807 --> 00:04:52,565
+Now, your turn.
+
+151
+00:04:52,565 --> 00:04:53,729
+Would a resort fee make
+
+152
+00:04:53,729 --> 00:04:54,943
+you book somewhere else?
+
+153
+00:04:54,943 --> 00:04:56,156
+Tell me in the comments.
+
+154
+00:04:56,336 --> 00:04:58,137
+Want to see how Costco makes half
+
+155
+00:04:58,137 --> 00:05:00,537
+its operating profit from a membership card?
+
+156
+00:05:00,537 --> 00:05:02,173
+Take a look at that case next.
+
+157
+00:05:02,353 --> 00:05:03,122
+I crack a new
+
+158
+00:05:03,122 --> 00:05:04,602
+money mystery every week.
+
+159
+00:05:04,602 --> 00:05:05,904
+Subscribe so you don't
+
+160
+00:05:05,904 --> 00:05:07,028
+miss the next case.
+
+161
+00:05:07,208 --> 00:05:09,192
+Until then, keep following the money!
+
