@@ -1,0 +1,624 @@
+1
+00:00:00,050 --> 00:00:02,212
+The McDonald's app gives you free food.
+
+2
+00:00:02,212 --> 00:00:03,709
+A burger here, fries there.
+
+3
+00:00:04,339 --> 00:00:06,227
+But here's the weird part.
+
+4
+00:00:06,227 --> 00:00:09,060
+About 95% of McDonald's restaurants are
+
+5
+00:00:09,060 --> 00:00:11,602
+run by franchisees, not McDonald's.
+
+6
+00:00:11,782 --> 00:00:13,177
+So why hand out free food
+
+7
+00:00:13,177 --> 00:00:15,129
+in restaurants it doesn't even run?
+
+8
+00:00:15,709 --> 00:00:15,889
+Hi!
+
+9
+00:00:15,889 --> 00:00:17,928
+I'm Penny, and I follow the money!
+
+10
+00:00:18,108 --> 00:00:19,776
+Today we're cracking the case
+
+11
+00:00:19,776 --> 00:00:21,155
+of McDonald's free food.
+
+12
+00:00:21,155 --> 00:00:23,512
+The franchise, the landlord, and the app.
+
+13
+00:00:24,192 --> 00:00:25,424
+Quick, before we start.
+
+14
+00:00:25,424 --> 00:00:26,120
+Make a guess.
+
+15
+00:00:26,300 --> 00:00:28,652
+In the 12 months to September
+
+16
+00:00:28,652 --> 00:00:31,653
+2026, how much did McDonald's loyalty
+
+17
+00:00:31,653 --> 00:00:34,330
+members spend, across 70 markets?
+
+18
+00:00:34,330 --> 00:00:36,034
+About $4 billion, $41
+
+19
+00:00:36,034 --> 00:00:38,062
+billion, or $410 billion?
+
+20
+00:00:40,862 --> 00:00:41,870
+Lock in your answer.
+
+21
+00:00:41,870 --> 00:00:43,382
+We'll crack it before the end.
+
+22
+00:00:44,062 --> 00:00:45,498
+Clue one. The franchise.
+
+23
+00:00:46,178 --> 00:00:48,734
+So who runs your McDonald's?
+
+24
+00:00:48,734 --> 00:00:50,468
+At the end of 2025,
+
+25
+00:00:50,468 --> 00:00:54,210
+there were 45,356 McDonald's restaurants.
+
+26
+00:00:54,840 --> 00:00:57,261
+About 95% were franchised.
+
+27
+00:00:57,261 --> 00:00:59,309
+That's 19 of every 20.
+
+28
+00:00:59,489 --> 00:01:01,705
+A franchisee is a local business owner.
+
+29
+00:01:01,705 --> 00:01:03,353
+They run the restaurant, hire
+
+30
+00:01:03,353 --> 00:01:05,115
+the crew, and flip the burgers.
+
+31
+00:01:05,295 --> 00:01:07,564
+About 95% franchised?
+
+32
+00:01:07,564 --> 00:01:08,860
+I'm 100% me!
+
+33
+00:01:09,640 --> 00:01:10,788
+But if franchisees run
+
+34
+00:01:10,788 --> 00:01:12,563
+the restaurants and sell the food,
+
+35
+00:01:12,563 --> 00:01:14,077
+how does McDonald's get paid?
+
+36
+00:01:14,257 --> 00:01:15,413
+Therefore, let's follow
+
+37
+00:01:15,413 --> 00:01:16,719
+the money to the landlord.
+
+38
+00:01:17,399 --> 00:01:18,709
+Clue two. The landlord.
+
+39
+00:01:19,389 --> 00:01:20,400
+Here's the trick.
+
+40
+00:01:20,400 --> 00:01:22,183
+Under a normal franchise deal,
+
+41
+00:01:22,183 --> 00:01:24,144
+McDonald's usually owns or leases
+
+42
+00:01:24,144 --> 00:01:25,690
+the land and the building.
+
+43
+00:01:26,320 --> 00:01:29,483
+In the markets it reports as consolidated,
+
+44
+00:01:29,483 --> 00:01:31,742
+it owns about 56% of the land,
+
+45
+00:01:31,742 --> 00:01:34,076
+and about 80% of the buildings.
+
+46
+00:01:34,256 --> 00:01:36,728
+Then the franchisee pays McDonald's rent and
+
+47
+00:01:36,728 --> 00:01:38,918
+royalties, based on a percent of sales.
+
+48
+00:01:39,098 --> 00:01:40,672
+A landlord that sells fries?
+
+49
+00:01:40,672 --> 00:01:41,459
+I'd still want
+
+50
+00:01:41,459 --> 00:01:42,808
+a receipt for that rent.
+
+51
+00:01:43,788 --> 00:01:46,674
+So how big is that landlord money?
+
+52
+00:01:46,674 --> 00:01:48,712
+In 2025, McDonald's took
+
+53
+00:01:48,712 --> 00:01:51,089
+in $26.9 billion in revenue.
+
+54
+00:01:51,719 --> 00:01:53,217
+$16.5 billion of it
+
+55
+00:01:53,217 --> 00:01:55,819
+came from franchised restaurants.
+
+56
+00:01:55,999 --> 00:01:57,848
+That's about 6 of every 10 revenue
+
+57
+00:01:57,848 --> 00:02:00,077
+dollars, from restaurants it doesn't run.
+
+58
+00:02:00,257 --> 00:02:02,552
+McDonald's own report calls it stable
+
+59
+00:02:02,552 --> 00:02:05,095
+and predictable revenue, which is largely
+
+60
+00:02:05,095 --> 00:02:07,017
+a function of franchisee sales.
+
+61
+00:02:07,797 --> 00:02:09,953
+First, one word: restaurant margin.
+
+62
+00:02:09,953 --> 00:02:11,863
+It's what the restaurants bring
+
+63
+00:02:11,863 --> 00:02:13,342
+in, minus what they cost
+
+64
+00:02:13,342 --> 00:02:15,005
+McDonald's to run or house.
+
+65
+00:02:15,185 --> 00:02:15,963
+Pop quiz!
+
+66
+00:02:16,143 --> 00:02:19,395
+In 2025, how much of McDonald's restaurant
+
+67
+00:02:19,395 --> 00:02:23,111
+margin dollars came from franchised restaurants?
+
+68
+00:02:23,111 --> 00:02:24,892
+About 30%, 60%, or 90%?
+
+69
+00:02:28,342 --> 00:02:29,641
+About 90%!
+
+70
+00:02:29,821 --> 00:02:31,643
+So the restaurant margin dollars
+
+71
+00:02:31,643 --> 00:02:33,920
+mostly come from franchised restaurants.
+
+72
+00:02:34,500 --> 00:02:35,261
+Clue cracked.
+
+73
+00:02:35,261 --> 00:02:37,487
+McDonald's earns rent and royalties as
+
+74
+00:02:37,487 --> 00:02:39,537
+a percent of what franchisees sell.
+
+75
+00:02:39,717 --> 00:02:40,486
+I crack a new
+
+76
+00:02:40,486 --> 00:02:41,965
+money mystery every week.
+
+77
+00:02:41,965 --> 00:02:43,267
+Subscribe so you don't
+
+78
+00:02:43,267 --> 00:02:44,392
+miss the next case.
+
+79
+00:02:45,072 --> 00:02:46,539
+But here's the next puzzle.
+
+80
+00:02:46,539 --> 00:02:49,094
+McDonald's doesn't run most of the restaurants.
+
+81
+00:02:49,094 --> 00:02:50,127
+So why does it care
+
+82
+00:02:50,127 --> 00:02:51,214
+if you open its app?
+
+83
+00:02:51,394 --> 00:02:53,348
+If rent and royalties follow sales,
+
+84
+00:02:53,348 --> 00:02:55,079
+then your visits are the prize.
+
+85
+00:02:55,259 --> 00:02:56,815
+Therefore, let's open the app.
+
+86
+00:02:57,495 --> 00:02:58,854
+Clue three. The app.
+
+87
+00:02:59,534 --> 00:03:01,271
+Now the free food makes sense.
+
+88
+00:03:01,271 --> 00:03:02,430
+Here's my deduction.
+
+89
+00:03:02,610 --> 00:03:03,950
+Rent and royalties are
+
+90
+00:03:03,950 --> 00:03:05,107
+a percent of sales.
+
+91
+00:03:05,107 --> 00:03:06,935
+So every extra visit, in every
+
+92
+00:03:06,935 --> 00:03:09,554
+restaurant, sends McDonald's a little more.
+
+93
+00:03:09,734 --> 00:03:11,144
+And the app's free rewards
+
+94
+00:03:11,144 --> 00:03:12,066
+give you a reason
+
+95
+00:03:12,066 --> 00:03:13,476
+to sign in, and come back.
+
+96
+00:03:14,106 --> 00:03:16,384
+McDonald's counts loyalty sales when
+
+97
+00:03:16,384 --> 00:03:18,978
+members identify themselves, like signing
+
+98
+00:03:18,978 --> 00:03:20,433
+in or scanning the app.
+
+99
+00:03:20,613 --> 00:03:22,098
+Free fries are never free.
+
+100
+00:03:22,098 --> 00:03:23,355
+They're an invitation!
+
+101
+00:03:24,135 --> 00:03:25,794
+Remember your guess from the start?
+
+102
+00:03:25,794 --> 00:03:26,648
+Here's the answer.
+
+103
+00:03:27,278 --> 00:03:29,902
+$41 billion, in 12 months!
+
+104
+00:03:30,302 --> 00:03:33,388
+That's what McDonald's loyalty members spent,
+
+105
+00:03:33,388 --> 00:03:35,170
+across 70 loyalty markets,
+
+106
+00:03:35,170 --> 00:03:37,228
+in the year to September 2026.
+
+107
+00:03:37,408 --> 00:03:40,873
+$41 billion? That's 4.1 trillion of me!
+
+108
+00:03:41,853 --> 00:03:42,818
+Quick maths break!
+
+109
+00:03:42,818 --> 00:03:44,050
+How much is that a day?
+
+110
+00:03:44,230 --> 00:03:48,403
+$41 billion, divided by 365 days.
+
+111
+00:03:49,033 --> 00:03:51,390
+About $112 million a day!
+
+112
+00:03:51,570 --> 00:03:53,764
+And McDonald's says it plans
+
+113
+00:03:53,764 --> 00:03:56,976
+to reach 250 million active loyalty users
+
+114
+00:03:56,976 --> 00:03:58,465
+by the end of 2027.
+
+115
+00:03:59,245 --> 00:03:59,962
+So what about
+
+116
+00:03:59,962 --> 00:04:01,947
+the famous broken ice-cream machine?
+
+117
+00:04:01,947 --> 00:04:03,160
+Follow the same money.
+
+118
+00:04:03,340 --> 00:04:04,763
+When the machine is down,
+
+119
+00:04:04,763 --> 00:04:06,129
+that sale never happens.
+
+120
+00:04:06,129 --> 00:04:07,438
+Not for the franchisee,
+
+121
+00:04:07,438 --> 00:04:09,202
+and not for McDonald's percent.
+
+122
+00:04:09,832 --> 00:04:12,975
+Repairers told US copyright officials that one
+
+123
+00:04:12,975 --> 00:04:16,049
+service menu took a 16-button-press sequence.
+
+124
+00:04:16,229 --> 00:04:18,379
+Since 2024, unlocking that kind
+
+125
+00:04:18,379 --> 00:04:20,667
+of machine's software for repairs
+
+126
+00:04:20,667 --> 00:04:21,984
+is legal in the US.
+
+127
+00:04:22,164 --> 00:04:23,164
+Broken on purpose?
+
+128
+00:04:23,164 --> 00:04:25,552
+The Copyright Office papers never say that.
+
+129
+00:04:26,332 --> 00:04:27,398
+So here's how I think
+
+130
+00:04:27,398 --> 00:04:28,615
+the money machine works.
+
+131
+00:04:28,795 --> 00:04:29,940
+Free food in the app.
+
+132
+00:04:30,120 --> 00:04:31,436
+You sign in and come back...
+
+133
+00:04:31,616 --> 00:04:33,397
+...so franchised restaurants sell more.
+
+134
+00:04:33,577 --> 00:04:35,662
+And McDonald's collects its percent.
+
+135
+00:04:35,662 --> 00:04:36,472
+Round it goes!
+
+136
+00:04:37,652 --> 00:04:38,640
+Penny's verdict!
+
+137
+00:04:38,820 --> 00:04:41,057
+My verdict: McDonald's hands out free
+
+138
+00:04:41,057 --> 00:04:42,870
+food because it gets a percent
+
+139
+00:04:42,870 --> 00:04:44,381
+of what franchisees sell.
+
+140
+00:04:44,561 --> 00:04:47,459
+About 95% of its restaurants are franchised.
+
+141
+00:04:47,459 --> 00:04:48,710
+So more visits mean
+
+142
+00:04:48,710 --> 00:04:50,290
+more rent and royalties.
+
+143
+00:04:50,470 --> 00:04:51,918
+The free food is the bait.
+
+144
+00:04:51,918 --> 00:04:53,534
+Your next visit is the catch.
+
+145
+00:04:54,214 --> 00:04:55,024
+Now, your turn.
+
+146
+00:04:55,024 --> 00:04:56,372
+Would free app food bring
+
+147
+00:04:56,372 --> 00:04:57,613
+you back to McDonald's?
+
+148
+00:04:57,613 --> 00:04:58,908
+Tell me in the comments.
+
+149
+00:04:59,088 --> 00:05:00,888
+Want to see how Costco makes half
+
+150
+00:05:00,888 --> 00:05:03,288
+its operating profit from a membership card?
+
+151
+00:05:03,288 --> 00:05:04,925
+Take a look at that case next.
+
+152
+00:05:05,105 --> 00:05:05,874
+I crack a new
+
+153
+00:05:05,874 --> 00:05:07,353
+money mystery every week.
+
+154
+00:05:07,353 --> 00:05:08,655
+Subscribe so you don't
+
+155
+00:05:08,655 --> 00:05:09,780
+miss the next case.
+
+156
+00:05:09,960 --> 00:05:11,944
+Until then, keep following the money!
+
