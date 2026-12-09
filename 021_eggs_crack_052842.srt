@@ -1,0 +1,48 @@
+1
+00:00:00,030 --> 00:00:01,011
+Why do eggs crack
+
+2
+00:00:01,011 --> 00:00:01,993
+when I boil them?
+
+3
+00:00:02,173 --> 00:00:04,242
+You'd think: too cold from the fridge?
+
+4
+00:00:04,522 --> 00:00:05,700
+True or myth?
+
+5
+00:00:07,050 --> 00:00:08,476
+Myth! In a 1972
+
+6
+00:00:08,476 --> 00:00:11,710
+study, prewarming barely mattered.
+
+7
+00:00:11,990 --> 00:00:13,683
+The real culprit: the insides
+
+8
+00:00:13,683 --> 00:00:15,259
+expand more than the shell!
+
+9
+00:00:15,589 --> 00:00:17,027
+In one study, eggs kept
+
+10
+00:00:17,027 --> 00:00:18,589
+at room temp cracked most
+
+11
+00:00:18,589 --> 00:00:19,839
+at about 5 days old.
+
+12
+00:00:20,219 --> 00:00:22,967
+Cracked egg? Its insides expand too much!
+
