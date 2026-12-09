@@ -1,0 +1,44 @@
+1
+00:00:00,030 --> 00:00:01,306
+Why do light bulbs burn out?
+
+2
+00:00:01,486 --> 00:00:02,362
+And why so often
+
+3
+00:00:02,362 --> 00:00:03,459
+right at the switch?
+
+4
+00:00:03,739 --> 00:00:06,435
+Guess! How big is the switch-on surge?
+
+5
+00:00:08,985 --> 00:00:12,234
+About 14 times normal, in filament bulbs!
+
+6
+00:00:12,514 --> 00:00:13,987
+Each hour it's lit, the
+
+7
+00:00:13,987 --> 00:00:15,908
+hot wire slowly wears thinner.
+
+8
+00:00:16,088 --> 00:00:17,426
+Then one switch-on jolt
+
+9
+00:00:17,426 --> 00:00:18,590
+snaps the weak spot.
+
+10
+00:00:18,920 --> 00:00:21,044
+So bulbs burn out from a worn-thin
+
+11
+00:00:21,044 --> 00:00:23,043
+wire, finished off by the surge!
+
