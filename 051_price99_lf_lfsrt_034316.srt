@@ -1,0 +1,620 @@
+1
+00:00:00,050 --> 00:00:01,885
+$4.99 vs $5.00.
+
+2
+00:00:01,885 --> 00:00:03,598
+Just 1¢ apart.
+
+3
+00:00:03,778 --> 00:00:06,853
+But in one big supermarket study, shoppers
+
+4
+00:00:06,853 --> 00:00:09,049
+reacted to 1¢ above a 99 price
+
+5
+00:00:09,049 --> 00:00:11,098
+as if it were more than 20¢!
+
+6
+00:00:11,278 --> 00:00:13,373
+So why do prices end in 99?
+
+7
+00:00:13,953 --> 00:00:14,133
+Hi!
+
+8
+00:00:14,133 --> 00:00:16,172
+I'm Penny, and I follow the money!
+
+9
+00:00:16,352 --> 00:00:17,565
+Today we're cracking
+
+10
+00:00:17,565 --> 00:00:18,717
+the case of the 99.
+
+11
+00:00:18,717 --> 00:00:19,990
+How common it is, why
+
+12
+00:00:19,990 --> 00:00:21,445
+it works, and the twist.
+
+13
+00:00:22,125 --> 00:00:23,356
+Quick, before we start.
+
+14
+00:00:23,356 --> 00:00:24,052
+Make a guess.
+
+15
+00:00:24,232 --> 00:00:26,684
+In one big US grocery chain,
+
+16
+00:00:26,684 --> 00:00:29,311
+from 1989 to 1997, were prices
+
+17
+00:00:29,311 --> 00:00:31,763
+ending in 9 lower than other
+
+18
+00:00:31,763 --> 00:00:34,740
+prices, about the same, or higher?
+
+19
+00:00:37,740 --> 00:00:38,748
+Lock in your answer.
+
+20
+00:00:38,748 --> 00:00:40,260
+We'll crack it before the end.
+
+21
+00:00:40,940 --> 00:00:42,140
+Clue one. Everywhere.
+
+22
+00:00:42,820 --> 00:00:44,717
+So how common is 99?
+
+23
+00:00:44,717 --> 00:00:47,847
+One study checked prices at 25 US
+
+24
+00:00:47,847 --> 00:00:51,451
+supermarket chains, from 2006 to 2019.
+
+25
+00:00:52,081 --> 00:00:53,886
+About 41% of those
+
+26
+00:00:53,886 --> 00:00:55,791
+prices ended in 99.
+
+27
+00:00:55,971 --> 00:00:58,008
+And 87% ended in a 9!
+
+28
+00:00:58,188 --> 00:00:59,575
+Another study found 9 is
+
+29
+00:00:59,575 --> 00:01:01,309
+the most common last digit for
+
+30
+00:01:01,309 --> 00:01:03,332
+the cents, and for the dollars too.
+
+31
+00:01:03,512 --> 00:01:03,847
+99¢.
+
+32
+00:01:03,847 --> 00:01:05,187
+That's 99 of me,
+
+33
+00:01:05,187 --> 00:01:07,196
+and never the hundredth!
+
+34
+00:01:07,976 --> 00:01:09,476
+But a 99 price is just
+
+35
+00:01:09,476 --> 00:01:11,317
+1¢ short of a round number.
+
+36
+00:01:11,317 --> 00:01:13,430
+Why would one tiny cent matter?
+
+37
+00:01:13,610 --> 00:01:15,044
+Therefore, let's follow that
+
+38
+00:01:15,044 --> 00:01:16,119
+cent into your brain.
+
+39
+00:01:16,799 --> 00:01:18,352
+Clue two. The left digit.
+
+40
+00:01:19,032 --> 00:01:21,395
+We read numbers from left to right.
+
+41
+00:01:21,395 --> 00:01:23,083
+So $4.99 starts with a 4.
+
+42
+00:01:23,713 --> 00:01:27,281
+Researchers call it left-digit bias: a $4.99
+
+43
+00:01:27,281 --> 00:01:30,200
+feels much lower than a $5.00 price.
+
+44
+00:01:30,380 --> 00:01:32,684
+One paper ran five experiments.
+
+45
+00:01:32,684 --> 00:01:35,210
+The effect showed up only when the
+
+46
+00:01:35,210 --> 00:01:38,182
+left digit changed, like $2.99 vs $3.00.
+
+47
+00:01:38,362 --> 00:01:39,731
+And it isn't just prices.
+
+48
+00:01:39,731 --> 00:01:40,607
+It shows up with
+
+49
+00:01:40,607 --> 00:01:41,812
+other big numbers too.
+
+50
+00:01:42,592 --> 00:01:44,031
+Like cars. Pop quiz!
+
+51
+00:01:44,211 --> 00:01:46,760
+In over 22 million used-car sales,
+
+52
+00:01:46,760 --> 00:01:49,084
+where did prices suddenly drop?
+
+53
+00:01:49,084 --> 00:01:50,733
+Every 500 miles, every
+
+54
+00:01:50,733 --> 00:01:52,457
+10,000 miles, or never?
+
+55
+00:01:55,907 --> 00:01:57,469
+Every 10,000 miles!
+
+56
+00:01:57,649 --> 00:01:59,409
+Cross a 10,000-mile mark on
+
+57
+00:01:59,409 --> 00:02:01,950
+the odometer, and the sale price drops.
+
+58
+00:02:01,950 --> 00:02:03,775
+Same left digit, new number.
+
+59
+00:02:03,955 --> 00:02:05,558
+And smaller drops showed up
+
+60
+00:02:05,558 --> 00:02:07,101
+at every 1,000 miles, too.
+
+61
+00:02:07,681 --> 00:02:09,041
+Clue three. Does it sell?
+
+62
+00:02:09,721 --> 00:02:11,689
+So does 99 actually sell more?
+
+63
+00:02:11,689 --> 00:02:13,328
+Two researchers tested it
+
+64
+00:02:13,328 --> 00:02:15,231
+in women's clothing catalogs.
+
+65
+00:02:15,861 --> 00:02:18,427
+Same items, different price endings.
+
+66
+00:02:18,427 --> 00:02:20,137
+And a 9 ending increased
+
+67
+00:02:20,137 --> 00:02:22,133
+demand in all 3 experiments!
+
+68
+00:02:22,313 --> 00:02:24,325
+The boost was stronger for new items,
+
+69
+00:02:24,325 --> 00:02:26,446
+and there's some evidence it was weaker
+
+70
+00:02:26,446 --> 00:02:28,078
+when the price also said Sale.
+
+71
+00:02:28,258 --> 00:02:30,938
+And remember the supermarket study?
+
+72
+00:02:30,938 --> 00:02:32,392
+1¢ above a 99 price
+
+73
+00:02:32,392 --> 00:02:34,230
+felt like more than 20¢.
+
+74
+00:02:35,010 --> 00:02:35,896
+Clue cracked.
+
+75
+00:02:35,896 --> 00:02:38,419
+The left digit makes 99 feel cheaper,
+
+76
+00:02:38,419 --> 00:02:40,192
+and in tests it sold more.
+
+77
+00:02:40,372 --> 00:02:41,143
+I crack a new
+
+78
+00:02:41,143 --> 00:02:42,567
+money mystery every day.
+
+79
+00:02:42,567 --> 00:02:43,873
+Subscribe so you don't
+
+80
+00:02:43,873 --> 00:02:45,000
+miss the next case.
+
+81
+00:02:45,680 --> 00:02:47,396
+But here's the real twist.
+
+82
+00:02:47,396 --> 00:02:48,583
+If 99 feels cheap,
+
+83
+00:02:48,583 --> 00:02:49,969
+is it actually cheap?
+
+84
+00:02:50,149 --> 00:02:52,393
+One research team checked over 98
+
+85
+00:02:52,393 --> 00:02:54,772
+million grocery prices to find out.
+
+86
+00:02:54,952 --> 00:02:56,661
+Therefore, let's check the receipts.
+
+87
+00:02:57,341 --> 00:02:59,000
+Remember your guess from the start?
+
+88
+00:02:59,000 --> 00:02:59,854
+Here's the answer.
+
+89
+00:03:00,484 --> 00:03:01,057
+Higher!
+
+90
+00:03:01,457 --> 00:03:05,016
+At that Chicago-area grocery chain, prices ending
+
+91
+00:03:05,016 --> 00:03:07,559
+in 9 were higher than other prices,
+
+92
+00:03:07,559 --> 00:03:09,665
+by as much as 18% on average.
+
+93
+00:03:09,845 --> 00:03:11,479
+So why did 9s feel cheap?
+
+94
+00:03:11,479 --> 00:03:12,852
+On sale prices there,
+
+95
+00:03:12,852 --> 00:03:14,225
+9s really were lower.
+
+96
+00:03:14,225 --> 00:03:16,644
+Shoppers learned that 9 means a deal.
+
+97
+00:03:16,824 --> 00:03:18,990
+And over time, the researchers say,
+
+98
+00:03:18,990 --> 00:03:20,661
+9-ending prices rose a lot,
+
+99
+00:03:20,661 --> 00:03:22,394
+and shoppers did not notice.
+
+100
+00:03:22,574 --> 00:03:24,462
+A deal that wasn't always a deal.
+
+101
+00:03:24,462 --> 00:03:25,378
+I'm scandalised.
+
+102
+00:03:26,358 --> 00:03:27,997
+Quick maths break!
+
+103
+00:03:27,997 --> 00:03:29,818
+On a $4.99 price, 1¢
+
+104
+00:03:29,818 --> 00:03:32,732
+is only about 0.2% of the price.
+
+105
+00:03:33,362 --> 00:03:34,398
+Yet it can feel
+
+106
+00:03:34,398 --> 00:03:35,711
+like more than 20¢.
+
+107
+00:03:35,711 --> 00:03:37,024
+That's more than 20
+
+108
+00:03:37,024 --> 00:03:38,406
+times its real size!
+
+109
+00:03:38,586 --> 00:03:39,999
+So do stores use the trick
+
+110
+00:03:39,999 --> 00:03:41,195
+as much as they could?
+
+111
+00:03:41,375 --> 00:03:43,071
+The supermarket study says no.
+
+112
+00:03:43,071 --> 00:03:44,598
+Stores price as if the bias
+
+113
+00:03:44,598 --> 00:03:46,238
+were much smaller than it is.
+
+114
+00:03:46,868 --> 00:03:49,231
+The author estimates the chains give
+
+115
+00:03:49,231 --> 00:03:50,937
+up about 1–4% of the gross
+
+116
+00:03:50,937 --> 00:03:52,447
+profit they could make.
+
+117
+00:03:52,627 --> 00:03:55,024
+And another study found prices ending in
+
+118
+00:03:55,024 --> 00:03:57,301
+9 change less often than other prices.
+
+119
+00:03:58,081 --> 00:03:58,898
+Bonus clue!
+
+120
+00:03:58,898 --> 00:04:00,979
+A popular story says 99¢ was
+
+121
+00:04:00,979 --> 00:04:03,358
+invented so cashiers had to open
+
+122
+00:04:03,358 --> 00:04:05,141
+the register for change.
+
+123
+00:04:05,321 --> 00:04:07,573
+Researchers have studied 9 endings
+
+124
+00:04:07,573 --> 00:04:08,897
+since at least 1936.
+
+125
+00:04:08,897 --> 00:04:10,420
+But that cashier story?
+
+126
+00:04:10,420 --> 00:04:11,414
+I couldn't find
+
+127
+00:04:11,414 --> 00:04:12,937
+a study that proves it.
+
+128
+00:04:13,717 --> 00:04:15,089
+So here's how I think
+
+129
+00:04:15,089 --> 00:04:16,461
+the 99 machine works.
+
+130
+00:04:16,641 --> 00:04:18,260
+Your eye grabs the left digit.
+
+131
+00:04:18,440 --> 00:04:19,802
+So the price feels cheaper.
+
+132
+00:04:19,982 --> 00:04:21,441
+So shoppers buy a bit more...
+
+133
+00:04:21,621 --> 00:04:23,079
+...and stores keep the 9.
+
+134
+00:04:23,079 --> 00:04:23,895
+Round it goes!
+
+135
+00:04:25,075 --> 00:04:26,063
+Penny's verdict!
+
+136
+00:04:26,243 --> 00:04:28,668
+My verdict: prices end in 99 because
+
+137
+00:04:28,668 --> 00:04:31,229
+your brain reads the left digit first.
+
+138
+00:04:31,409 --> 00:04:32,961
+1¢ short can feel like
+
+139
+00:04:32,961 --> 00:04:34,231
+more than 20¢ off.
+
+140
+00:04:34,411 --> 00:04:35,838
+99 and a hundred.
+
+141
+00:04:35,838 --> 00:04:38,690
+1¢ apart, but they feel far apart.
+
+142
+00:04:38,870 --> 00:04:40,392
+The 9 is about how a price
+
+143
+00:04:40,392 --> 00:04:42,265
+feels, not always what it costs.
+
+144
+00:04:42,945 --> 00:04:43,940
+Now, your turn.
+
+145
+00:04:43,940 --> 00:04:45,730
+When you see $4.99, does it
+
+146
+00:04:45,730 --> 00:04:46,857
+feel like 4 or 5?
+
+147
+00:04:46,857 --> 00:04:48,449
+Tell me in the comments.
+
+148
+00:04:48,629 --> 00:04:50,162
+Want to see how much it costs
+
+149
+00:04:50,162 --> 00:04:51,431
+to make a penny like me?
+
+150
+00:04:51,431 --> 00:04:53,017
+Take a look at that case next.
+
+151
+00:04:53,197 --> 00:04:53,969
+I crack a new
+
+152
+00:04:53,969 --> 00:04:55,393
+money mystery every day.
+
+153
+00:04:55,393 --> 00:04:56,698
+Subscribe so you don't
+
+154
+00:04:56,698 --> 00:04:57,826
+miss the next case.
+
+155
+00:04:58,006 --> 00:04:59,990
+Until then, keep following the money!
+
