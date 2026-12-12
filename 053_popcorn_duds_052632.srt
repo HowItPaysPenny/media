@@ -1,0 +1,44 @@
+1
+00:00:00,030 --> 00:00:01,580
+Why is my popcorn not popping?
+
+2
+00:00:01,860 --> 00:00:02,842
+Guess the culprit!
+
+3
+00:00:04,692 --> 00:00:05,460
+The shell!
+
+4
+00:00:06,240 --> 00:00:08,623
+Each kernel is a tiny pressure cooker.
+
+5
+00:00:09,253 --> 00:00:11,690
+Leaky shells let the steam escape!
+
+6
+00:00:12,420 --> 00:00:14,949
+In oven tests, kernels
+
+7
+00:00:14,949 --> 00:00:17,478
+popped at about 356°F!
+
+8
+00:00:17,758 --> 00:00:18,925
+Duds in the bowl?
+
+9
+00:00:18,925 --> 00:00:20,710
+Their shells leaked steam!
+
+10
+00:00:20,890 --> 00:00:22,339
+Subscribe, and comment a question
+
+11
+00:00:22,339 --> 00:00:23,481
+for the Professor to test!
+
