@@ -1,0 +1,44 @@
+1
+00:00:00,030 --> 00:00:00,979
+Why do my lights
+
+2
+00:00:00,979 --> 00:00:02,521
+dim when appliances start?
+
+3
+00:00:02,701 --> 00:00:04,424
+So what stole the power?
+
+4
+00:00:04,704 --> 00:00:06,415
+A fridge motor at rest
+
+5
+00:00:06,415 --> 00:00:07,893
+draws a huge surge.
+
+6
+00:00:08,173 --> 00:00:09,529
+Guess how big the surge is!
+
+7
+00:00:10,729 --> 00:00:12,834
+Usually about 6 times the running current!
+
+8
+00:00:13,614 --> 00:00:15,430
+That surge dips the voltage in
+
+9
+00:00:15,430 --> 00:00:16,943
+your wires, so bulbs dim.
+
+10
+00:00:17,273 --> 00:00:19,584
+Once the motor spins, they brighten.
+
+11
+00:00:19,584 --> 00:00:21,316
+That's why your lights dim!
+
