@@ -1,0 +1,44 @@
+1
+00:00:00,030 --> 00:00:00,727
+Why do ice cubes
+
+2
+00:00:00,727 --> 00:00:01,685
+shrink in the freezer?
+
+3
+00:00:01,685 --> 00:00:02,848
+B: no melting!
+
+4
+00:00:03,578 --> 00:00:05,936
+Freezers sit near 0°F, too
+
+5
+00:00:05,936 --> 00:00:07,477
+cold to melt ice!
+
+6
+00:00:07,657 --> 00:00:08,689
+So where does it go?
+
+7
+00:00:09,019 --> 00:00:10,732
+Molecules leave the ice straight
+
+8
+00:00:10,732 --> 00:00:12,659
+as vapor. That's called sublimation!
+
+9
+00:00:13,639 --> 00:00:15,842
+Frost-free freezers keep the air dry,
+
+10
+00:00:15,842 --> 00:00:17,449
+so the vapor keeps leaving!
+
+11
+00:00:18,429 --> 00:00:20,902
+So your ice cubes shrink without melting!
+
