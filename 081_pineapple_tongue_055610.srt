@@ -1,0 +1,32 @@
+1
+00:00:00,030 --> 00:00:01,390
+Why does pineapple burn your tongue?
+
+2
+00:00:01,390 --> 00:00:02,375
+B: an enzyme!
+
+3
+00:00:02,655 --> 00:00:05,262
+Scientists think it's bromelain:
+
+4
+00:00:05,262 --> 00:00:07,461
+enzymes that snip proteins!
+
+5
+00:00:08,491 --> 00:00:10,292
+In lab tests, 8 minutes
+
+6
+00:00:10,292 --> 00:00:12,250
+at 176°F almost stops it!
+
+7
+00:00:12,830 --> 00:00:14,662
+So that burn is likely
+
+8
+00:00:14,662 --> 00:00:16,911
+an enzyme snipping protein!
+
