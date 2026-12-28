@@ -1,0 +1,40 @@
+1
+00:00:00,030 --> 00:00:00,806
+Why does sour candy
+
+2
+00:00:00,806 --> 00:00:01,705
+make your tongue hurt?
+
+3
+00:00:01,705 --> 00:00:02,876
+B: it's the acid!
+
+4
+00:00:03,606 --> 00:00:05,466
+In lab tests, sour
+
+5
+00:00:05,466 --> 00:00:07,223
+candy hit pH 2.3!
+
+6
+00:00:07,753 --> 00:00:09,010
+In lab cells, acid like
+
+7
+00:00:09,010 --> 00:00:10,213
+that can switch on the
+
+8
+00:00:10,213 --> 00:00:11,634
+same pain sensor as chili!
+
+9
+00:00:12,164 --> 00:00:13,580
+So that sting? Acid can
+
+10
+00:00:13,580 --> 00:00:14,996
+trip your chili sensor!
+
